@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,736 · **Forks**: 60 · **Open issues**: 163 · **Contributors**: 11
+- **Stars**: 2,735 · **Forks**: 61 · **Open issues**: 163 · **Contributors**: 11
 
 ## Totals (cumulative)
 
-- **Releases**: 54 · **Merged PRs**: 9 · **Open PRs**: 1 · **Closed issues**: 149 · **Open issues**: 14 · **Commits**: 2438
+- **Releases**: 54 · **Merged PRs**: 9 · **Open PRs**: 2 · **Closed issues**: 149 · **Open issues**: 14 · **Commits**: 2438
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 0 | 0 | 1 | 3 |
-| 90d | 2026-10-02 | 0 | 0 | 0 | 0 | 1 | 11 |
-| last180d | 2026-07-04 | 0 | 1 | 0 | 8 | 2 | 62 |
-| 360d | 2026-01-05 | 1 | 2 | 0 | 16 | 5 | 396 |
-| last720d | 2025-01-10 | 20 | 3 | 0 | 41 | 8 | 881 |
+| 30d | 2026-12-02 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-11-02 | 0 | 0 | 1 | 0 | 1 | 3 |
+| 90d | 2026-10-03 | 0 | 0 | 1 | 0 | 1 | 11 |
+| last180d | 2026-07-05 | 0 | 1 | 1 | 8 | 2 | 62 |
+| 360d | 2026-01-06 | 1 | 2 | 1 | 16 | 5 | 396 |
+| last720d | 2025-01-11 | 20 | 3 | 1 | 41 | 8 | 878 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for euporie lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:16:39Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:50:37Z._
